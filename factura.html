@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programa de Facturación</title>
+  </head>
+  <body>
+    <h2>Factura</h2>
+
+    <form id="facturaForm">
+      <input
+        type="text"
+        name="cliente"
+        placeholder="Nombre del cliente"
+        required
+      /><br /><br />
+      <input
+        type="text"
+        name="producto"
+        placeholder="Producto"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="precio"
+        placeholder="Valor unitario"
+        required
+      /><br /><br />
+      <input
+        type="number"
+        name="cantidad"
+        placeholder="Cantidad"
+        required
+      /><br /><br />
+      <input
+        type="number"
+        name="iva"
+        value="19"
+        readonly
+      /><br /><br />
+
+      <button type="submit">Generar factura</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <script src="js/factura.js"></script>
+  </body>
+</html>
